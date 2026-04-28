@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.8/dist/css/bootstrap.min.css">
+    <script src="./bootstrap-5.3.8/dist/js/bootstrap.min.js"></script>
+
+    <script src="./jquery-4.0.0.min.js" defer></script>
+
+    <link rel="stylesheet" href="./datatables.min.css">
+    <script src="./datatables.min.js" defer></script>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./index.js" defer></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="text-center mb-3">Student Registation</h2>
+        <form class="form my-2 p-3">
+            <div class="my-2 rounded border border-2 p-3">
+                <h3 class="text-center mb-3">Student Details</h3>
+                <div class="mb-3">
+                    <label for="name" class="form-label fw-medium">Name</label>
+                    <input id="name" class="form-control" placeholder="Your Full Name"></input>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label fw-medium">Email</label>
+                    <input id="email" class="form-control" placeholder="Your Email"></input>
+                </div>
+                <div class="mb-3">
+                    <label for="phone" class="form-label fw-medium">Phone</label>
+                    <input id="phone" class="form-control" placeholder="Your Number"></input>
+                </div>
+                <div class="row row-cols-3">
+                    <div class="mb-3 col">
+                        <label for="country" class="form-label fw-medium">Country</label>
+                        <select class="form-select" name="country" id="country">
+                            <option value="" selected disabled>Country</option>
+
+                        </select>
+
+                    </div>
+                    <div class="mb-3 col">
+                        <label for="state" class="form-label fw-medium">State</label>
+                        <select class="form-select" name="state" id="state">
+                            <option value="" selected disabled>State</option>
+
+                        </select>
+                    </div>
+                    <div class="mb-3 col">
+                        <label for="city" class="form-label fw-medium">City</label>
+                        <select class="form-select" name="city" id="city">
+                            <option value="" selected disabled>City</option>
+
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="my-2 rounded border border-2 p-3">
+                <div class="d-flex justify-content-between mb-3">
+                    <h3 class="">Student Details</h3>
+                    <button type="button" id="adds" class="btn btn-secondary">+ Add</button>
+                </div>
+
+                <div id="all-course">
+                    
+                    <div id="1" class="row mb-3 course">
+                        <div class="col">
+                            <input id="degree" class="form-control" placeholder="Degree"></input>
+
+                        </div>
+                        <div class="col">
+                            <input id="institute" class="form-control" placeholder="Institute"></input>
+
+                        </div>
+                        <div class="col">
+                            <input id="year" class="form-control" placeholder="Year"></input>
+
+                        </div>
+                        <div class="col">
+                            <input id="percentage" class="form-control" placeholder="Percentage"></input>
+
+                        </div>
+                        <div class="col-auto">
+                            <button type="button" class="btn btn-danger cross" disabled>X</button>
+                        </div>
+                    </div>
+                    <div id="2" class="row mb-3 course">
+                        <div class="col">
+                            <input id="degree" class="form-control" placeholder="Degree"></input>
+
+                        </div>
+                        <div class="col">
+                            <input id="institute" class="form-control" placeholder="Institute"></input>
+
+                        </div>
+                        <div class="col">
+                            <input id="year" class="form-control" placeholder="Year"></input>
+
+                        </div>
+                        <div class="col">
+                            <input id="percentage" class="form-control" placeholder="Percentage"></input>
+
+                        </div>
+                        <div class="col-auto">
+                            <button type="button" class="btn btn-danger cross" disabled >X</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            <button type="button" id="save" class="btn btn-primary  px-5 fs-5">Save</button>
+        </form>
+
+        <div >
+            <table id="table-student">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Average(%)</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+        </div>
+        
+    </div>
+</body>
+
+</html>
